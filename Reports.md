@@ -1,46 +1,46 @@
+- [Targeted Threats Project](https://targetedthreats.net), CitizenLab
+- [Syrian Malware](http://syrianmalware.com/)
+- [Fake YouTube Site Targets Syrian Activists With Malware](https://www.eff.org/deeplinks/2012/03/fake-youtube-site-targets-syrian-activists-malware), EFF - March 15, 2012
+- [Syrian Activists Targeted With Facebook Phishing Attack](https://www.eff.org/deeplinks/2012/03/pro-syrian-government-hackers-target-syrian-activists-facebook-phishing-attack), EFF - March 29, 2012
+- [Campaign Targeting Syrian Activists Escalates with New Surveillance Malware](https://www.eff.org/deeplinks/2012/04/campaign-targeting-syrian-activists-escalates-with-new-surveillance-malware), EFF - April 4, 2012
+- [Some quick Syrian government malware analysis](http://syrianfreedom.org/some-quick-syrian-malware-analysis), Syrian Freedom - April 20, 2012
+- [Targeted Attacks in Syria](https://www.f-secure.com/weblog/archives/00002356.html), F-Secure - May 3, 2012
+- [Trojan Hidden in Fake Revolutionary Documents Targets Syrian Activists](https://www.eff.org/deeplinks/2012/05/trojan-hidden-fake-revolutionary-documents-targets-syrian-activists), EFF - May 31, 2012
 - [Syrian Activists Targeted with BlackShades Spy Software](https://citizenlab.org/2012/06/syrian-activists-targeted-with-blackshades-spy-software/), CitizenLab - June 19, 2012
+- [New Trojan Spread Over Skype as Cat and Mouse Game Between Syrian Activists and Pro-Syrian-Government Hackers Continues](https://www.eff.org/deeplinks/2012/06/darkshades-rat-and-syrian-malware), EFF - June 19, 2012
+- [New Malware Targeting Syrian Activists Uses Blackshades Commercial Trojan](https://www.eff.org/deeplinks/2012/07/new-blackshades-malware), EFF - July 12, 2012
 - [Recent Observations in Tibet-Related Information Operations: Advanced social engineering for the distribution of LURK malware](https://citizenlab.org/2012/07/recent-observations/), CitizenLab - July 26, 2012
 - [From Bahrain With Love: FinFisher’s Spy Kit Exposed?](https://citizenlab.org/2012/07/from-bahrain-with-love-finfishers-spy-kit-exposed/), CitizenLab - July 25, 2012
+- [Analysis of the FinFisher Lawful Interception Malware](https://community.rapid7.com/community/infosec/blog/2012/08/08/finfisher), Rapid7 - August 2, 2012
 - [The SmartPhone Who Loved Me: FinFisher Goes Mobile?](https://citizenlab.org/2012/08/the-smartphone-who-loved-me-finfisher-goes-mobile/), CitizenLab - August 29, 2012
 - [Backdoors are Forever: Hacking Team and the Targeting of Dissent?](https://citizenlab.org/2012/10/backdoors-are-forever-hacking-team-and-the-targeting-of-dissent/), CitizenLab - October 10, 2012
+- [The Internet is Back in Syria and So is Malware Targeting Syrian Activists](https://www.eff.org/deeplinks/2012/12/iinternet-back-in-syria-so-is-malware), EFF - December 3, 2012
+- [Hacked Website, Java Vulnerability Used to Target UAE Activist with Spyware](https://bahrainwatch.org/blog/2013/01/15/hacked-website-java-vulnerability-used-to-target-uae-activist-with-spyware/), Bahrain Watch - January 15, 2013
 - [You Only Click Twice: FinFisher’s Global Proliferation](https://citizenlab.org/2013/03/you-only-click-twice-finfishers-global-proliferation-2/), CitizenLab - March 13, 2013
+- [Mac Spyware Found at Oslo Freedom Forum](https://www.f-secure.com/weblog/archives/00002554.html), F-Secure - May 16, 2013
 - [Surtr: Malware Family Targeting the Tibetan Community](https://citizenlab.org/2013/08/surtr-malware-family-targeting-the-tibetan-community/), CitizenLab - August 2, 2013
+- [Social Engineering and Malware in Syria: EFF and Citizen Lab's Latest Report on the Digital Battlefield](https://www.eff.org/deeplinks/2013/12/social-engineering-and-malware-syria-eff-and-citizen-labs-latest-report-digital), EFF - December 23, 2013
+- [Vietnamese Malware Gets Very Personal](https://www.eff.org/deeplinks/2014/01/vietnamese-malware-gets-personal), EFF - January 19, 2014
 - [Hacking Team and the Targeting of Ethiopian Journalists](https://citizenlab.org/2014/02/hacking-team-targeting-ethiopian-journalists/), CitizenLab - February 12, 2014
 - [Mapping Hacking Team's "Untraceable" Spyware](https://citizenlab.org/2014/02/mapping-hacking-teams-untraceable-spyware/), CitizenLab - February 17, 2014
 - [Hacking Team’s US Nexus](https://citizenlab.org/2014/02/hacking-teams-us-nexus/), CitizenLab - February 28, 2014
 - [Maliciously Repackaged Psiphon Found](https://citizenlab.org/2014/03/maliciously-repackaged-psiphon/), CitizenLab - March 13, 2014
+- [Operation Saffron Rose](https://www.fireeye.com/blog/threat-research/2014/05/operation-saffron-rose.html), FireEye - May 2014
 - [Schrodinger’s Cat Video and the Death of Clear-Text](https://citizenlab.org/2014/08/cat-video-and-the-death-of-clear-text/), CitizenLab - August 15, 2014
+- [When Governments Hack Opponents](https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-marczak.pdf), Usenix - August 20, 2014
+- [Analysis of Code4HK](https://malware.lu/articles/2014/09/29/analysis-of-code4hk.html), Malware.lu - September 29, 2014
+- [Democracy in Hong Kong Under Attack](http://www.volexity.com/blog/?p=33), Volexity - October 9, 2014
 - [Hacking Team Reloaded? US-Based Ethiopian Journalists Again Targeted with Spyware](https://citizenlab.org/2015/03/hacking-team-reloaded-us-based-ethiopian-journalists-targeted-spyware/), CitizenLab - March 9, 2015
 - [Tibetan Uprising Day Malware Attacks](https://citizenlab.org/2015/03/tibetan-uprising-day-malware-attacks/), CitizenLab - March 10, 2015
 - [Targeted Attacks against Tibetan and Hong Kong Groups Exploiting CVE-2014-4114](https://citizenlab.org/2015/06/targeted-attacks-against-tibetan-and-hong-kong-groups-exploiting-cve-2014-4114/), CitizenLab - June 15, 2015
+- [Inside the Spyware Campaign Against Argentine Troublemakers](https://theintercept.com/2015/08/21/inside-the-spyware-campaign-against-argentine-troublemakers-including-alberto-nisman/), The Intercept - August 21, 2015
 - [Targeted Malware Attacks against NGO Linked to Attacks on Burmese Government Websites](https://citizenlab.org/2015/10/targeted-attacks-ngo-burma/), CitizenLab - October 16, 2015
 - [Packrat: Seven Years of a South American Threat Actor](https://citizenlab.org/2015/12/packrat-report/), CitizenLab - December 8, 2015
 - [Between Hong Kong and Burma: Tracking UP007 and SLServer Espionage Campaigns](https://citizenlab.org/2016/04/between-hong-kong-and-burma/), CitizenLab - April 18, 2016
-- [Keep Calm and (Don’t) Enable Macros: A New Threat Actor Targets UAE Dissidents](https://citizenlab.org/2016/05/stealth-falcon/), CitizenLab - May 29, 2016
-- [The Million Dollar Dissident: NSO Group’s iPhone Zero-Days used against a UAE Human Rights Defender](https://citizenlab.org/2016/08/million-dollar-dissident-iphone-zero-day-nso-group-uae/), CitizenLab - August 24, 2016
-- [When Governments Hack Opponents](https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-marczak.pdf), Usenix - August 20, 2014
-- [Hacked Website, Java Vulnerability Used to Target UAE Activist with Spyware](https://bahrainwatch.org/blog/2013/01/15/hacked-website-java-vulnerability-used-to-target-uae-activist-with-spyware/), Bahrain Watch - January 15, 2013
-- [Analysis of the FinFisher Lawful Interception Malware](https://community.rapid7.com/community/infosec/blog/2012/08/08/finfisher), Rapid7 - August 2, 2012
-- [Malware Posing as Human Rights Organizations and Commercial Software Targeting Iranians, Foreign Policy Institutions and Middle Eastern Countries](https://iranthreats.github.io/resources/human-rights-impersonation-malware/), Guarnieri & Anderson - September 1, 2016
-- [Increased Use of Malware Target Journalists](https://iranthreats.github.io/resources/android-malware/), Guarnieri & Anderson - August 24, 2016
-- [Iran and the Soft-War for Internet Dominance](https://iranthreats.github.io/us-16-Guarnieri-Anderson-Iran-And-The-Soft-War-For-Internet-Dominance-paper.pdf), Guarnieri & Anderson - August 4, 2016
-- [Analysis of Code4HK](https://malware.lu/articles/2014/09/29/analysis-of-code4hk.html), Malware.lu - September 29, 2014
-- [Targeted Threats Project](https://targetedthreats.net), CitizenLab
-- [Inside the Spyware Campaign Against Argentine Troublemakers](https://theintercept.com/2015/08/21/inside-the-spyware-campaign-against-argentine-troublemakers-including-alberto-nisman/), The Intercept - August 21, 2015
-- [Fake YouTube Site Targets Syrian Activists With Malware](https://www.eff.org/deeplinks/2012/03/fake-youtube-site-targets-syrian-activists-malware), EFF - March 15, 2012
-- [Syrian Activists Targeted With Facebook Phishing Attack](https://www.eff.org/deeplinks/2012/03/pro-syrian-government-hackers-target-syrian-activists-facebook-phishing-attack), EFF - March 29, 2012
-- [Campaign Targeting Syrian Activists Escalates with New Surveillance Malware](https://www.eff.org/deeplinks/2012/04/campaign-targeting-syrian-activists-escalates-with-new-surveillance-malware), EFF - April 4, 2012
-- [Trojan Hidden in Fake Revolutionary Documents Targets Syrian Activists](https://www.eff.org/deeplinks/2012/05/trojan-hidden-fake-revolutionary-documents-targets-syrian-activists), EFF - May 31, 2012
-- [New Trojan Spread Over Skype as Cat and Mouse Game Between Syrian Activists and Pro-Syrian-Government Hackers Continues](https://www.eff.org/deeplinks/2012/06/darkshades-rat-and-syrian-malware), EFF - June 19, 2012
-- [New Malware Targeting Syrian Activists Uses Blackshades Commercial Trojan](https://www.eff.org/deeplinks/2012/07/new-blackshades-malware), EFF - July 12, 2012
-- [The Internet is Back in Syria and So is Malware Targeting Syrian Activists](https://www.eff.org/deeplinks/2012/12/iinternet-back-in-syria-so-is-malware), EFF - December 3, 2012
-- [Vietnamese Malware Gets Very Personal](https://www.eff.org/deeplinks/2014/01/vietnamese-malware-gets-personal), EFF - January 19, 2014
-- [I Got a Letter From the Government the Other Day... Unveiling a Campaign of Intimidation, Kidnapping, and Malware in Kazakhstan](https://www.eff.org/files/2016/08/03/i-got-a-letter-from-the-government.pdf), EFF - August 3, 2016
-- [Social Engineering and Malware in Syria: EFF and Citizen Lab's Latest Report on the Digital Battlefield](https://www.eff.org/deeplinks/2013/12/social-engineering-and-malware-syria-eff-and-citizen-labs-latest-report-digital), EFF - December 23, 2013
-- [Operation Saffron Rose](https://www.fireeye.com/blog/threat-research/2014/05/operation-saffron-rose.html), FireEye - May 2014
-- [Targeted Attacks in Syria](https://www.f-secure.com/weblog/archives/00002356.html), F-Secure - May 3, 2012
-- [Mac Spyware Found at Oslo Freedom Forum](https://www.f-secure.com/weblog/archives/00002554.html), F-Secure - May 16, 2013
-- [Some quick Syrian government malware analysis](http://syrianfreedom.org/some-quick-syrian-malware-analysis), Syrian Freedom - April 20, 2012
-- [Syrian Malware](http://syrianmalware.com/)
-- [Democracy in Hong Kong Under Attack](http://www.volexity.com/blog/?p=33), Volexity - October 9, 2014
 - [New Poison Ivy RAT Variant Targets Hong Kong Pro-Democracy Activists](http://researchcenter.paloaltonetworks.com/2016/04/unit42-new-poison-ivy-rat-variant-targets-hong-kong-pro-democracy-activists/), Palo Alto Networks - April 21, 2016
+- [Keep Calm and (Don’t) Enable Macros: A New Threat Actor Targets UAE Dissidents](https://citizenlab.org/2016/05/stealth-falcon/), CitizenLab - May 29, 2016
+- [I Got a Letter From the Government the Other Day... Unveiling a Campaign of Intimidation, Kidnapping, and Malware in Kazakhstan](https://www.eff.org/files/2016/08/03/i-got-a-letter-from-the-government.pdf), EFF - August 3, 2016
+- [Iran and the Soft-War for Internet Dominance](https://iranthreats.github.io/us-16-Guarnieri-Anderson-Iran-And-The-Soft-War-For-Internet-Dominance-paper.pdf), Guarnieri & Anderson - August 4, 2016
+- [Increased Use of Malware Target Journalists](https://iranthreats.github.io/resources/android-malware/), Guarnieri & Anderson - August 24, 2016
+- [The Million Dollar Dissident: NSO Group’s iPhone Zero-Days used against a UAE Human Rights Defender](https://citizenlab.org/2016/08/million-dollar-dissident-iphone-zero-day-nso-group-uae/), CitizenLab - August 24, 2016
+- [Malware Posing as Human Rights Organizations and Commercial Software Targeting Iranians, Foreign Policy Institutions and Middle Eastern Countries](https://iranthreats.github.io/resources/human-rights-impersonation-malware/), Guarnieri & Anderson - September 1, 2016
