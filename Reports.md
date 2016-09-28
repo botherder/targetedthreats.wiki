@@ -1,3 +1,5 @@
+This is a somewhat comprehensive list of reports published by a number of organizations and individuals, that expose the use of targeted surveillance for the purpose of spying on members of civil society, suppress dissent, and monitor journalists.
+
 - [Targeted Threats Project](https://targetedthreats.net) - CitizenLab
 - [Syrian Malware](http://syrianmalware.com/)
 - March 15, 2012: [Fake YouTube Site Targets Syrian Activists With Malware](https://www.eff.org/deeplinks/2012/03/fake-youtube-site-targets-syrian-activists-malware) - EFF
