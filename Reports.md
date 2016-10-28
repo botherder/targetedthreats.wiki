@@ -46,3 +46,5 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - August 24, 2016: [Increased Use of Malware Target Journalists](https://iranthreats.github.io/resources/android-malware/) - Guarnieri & Anderson
 - August 24, 2016: [The Million Dollar Dissident: NSO Group’s iPhone Zero-Days used against a UAE Human Rights Defender](https://citizenlab.org/2016/08/million-dollar-dissident-iphone-zero-day-nso-group-uae/) - CitizenLab
 - September 1, 2016: [Malware Posing as Human Rights Organizations and Commercial Software Targeting Iranians, Foreign Policy Institutions and Middle Eastern Countries](https://iranthreats.github.io/resources/human-rights-impersonation-malware/) - Guarnieri & Anderson
+- October 25, 2016: [Houdini's Magic Reappearance](http://researchcenter.paloaltonetworks.com/2016/10/unit42-houdinis-magic-reappearance/) - Palo Alto Networks
+- October 26, 2016: [Moonlight – Targeted attacks in the Middle East](http://blog.vectranetworks.com/blog/moonlight-middle-east-targeted-attacks) - Vectra Networks
