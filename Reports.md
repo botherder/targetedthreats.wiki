@@ -36,8 +36,10 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - March 10, 2015: [Tibetan Uprising Day Malware Attacks](https://citizenlab.org/2015/03/tibetan-uprising-day-malware-attacks/) - CitizenLab
 - June 15, 2015: [Targeted Attacks against Tibetan and Hong Kong Groups Exploiting CVE-2014-4114](https://citizenlab.org/2015/06/targeted-attacks-against-tibetan-and-hong-kong-groups-exploiting-cve-2014-4114/) - CitizenLab
 - August 21, 2015: [Inside the Spyware Campaign Against Argentine Troublemakers](https://theintercept.com/2015/08/21/inside-the-spyware-campaign-against-argentine-troublemakers-including-alberto-nisman/) - The Intercept
+- August 27, 2016 [New Spear Phishing Campaign Pretends to be EFF](https://www.eff.org/deeplinks/2015/08/new-spear-phishing-campaign-pretends-be-eff)
 - October 16, 2015: [Targeted Malware Attacks against NGO Linked to Attacks on Burmese Government Websites](https://citizenlab.org/2015/10/targeted-attacks-ngo-burma/) - CitizenLab
 - December 8, 2015: [Packrat: Seven Years of a South American Threat Actor](https://citizenlab.org/2015/12/packrat-report/) - CitizenLab
+- April 13, 2016 [The Four Element Sword Engagement](https://www.arbornetworks.com/blog/asert/four-element-sword-engagement/) - Arbor Networks
 - April 18, 2016: [Between Hong Kong and Burma: Tracking UP007 and SLServer Espionage Campaigns](https://citizenlab.org/2016/04/between-hong-kong-and-burma/) - CitizenLab
 - April 21, 2016: [New Poison Ivy RAT Variant Targets Hong Kong Pro-Democracy Activists](http://researchcenter.paloaltonetworks.com/2016/04/unit42-new-poison-ivy-rat-variant-targets-hong-kong-pro-democracy-activists/) - Palo Alto Networks
 - May 29, 2016: [Keep Calm and (Don’t) Enable Macros: A New Threat Actor Targets UAE Dissidents](https://citizenlab.org/2016/05/stealth-falcon/) - CitizenLab
@@ -50,3 +52,4 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - October 26, 2016: [Moonlight – Targeted attacks in the Middle East](http://blog.vectranetworks.com/blog/moonlight-middle-east-targeted-attacks) - Vectra Networks
 - November 11, 2016: [Fictitious Profiles and WebRTC's Privacy Leaks Used To Identify Iranian Activists](https://iranthreats.github.io/resources/webrtc-deanonymization/) - Anderson & Guarnieri
 - November 17, 2016: [It's Parliamentary: KeyBoy and the targeting of the Tibetan Community](https://citizenlab.org/2016/11/parliament-keyboy/) - Citizen Lab
+- December 20, 2016: [Some Malware Victims in Turkey Have No Idea They’ve Been Targeted](https://motherboard.vice.com/read/some-malware-victims-in-turkey-have-no-idea-theyve-been-targeted) - Motherboard/Arsenal Consulting 
