@@ -53,3 +53,7 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - November 11, 2016: [Fictitious Profiles and WebRTC's Privacy Leaks Used To Identify Iranian Activists](https://iranthreats.github.io/resources/webrtc-deanonymization/) - Anderson & Guarnieri
 - November 17, 2016: [It's Parliamentary: KeyBoy and the targeting of the Tibetan Community](https://citizenlab.org/2016/11/parliament-keyboy/) - Citizen Lab
 - December 20, 2016: [Some Malware Victims in Turkey Have No Idea They’ve Been Targeted](https://motherboard.vice.com/read/some-malware-victims-in-turkey-have-no-idea-theyve-been-targeted) - Motherboard/Arsenal Consulting 
+- February 2, 2017: [Nile Phish: Large-Scale Phishing Campaign Targeting Egyptian Civil Society](https://citizenlab.org/2017/02/nilephish-report/) - Citizen Lab
+- February 6, 2017: [iKittens: Iranian Actor Resurfaces with Malware for Mac](https://iranthreats.github.io/resources/macdownloader-macos-malware/) - Anderson & Guarnieri
+- February 11, 2017: [Bitter Sweet: Supporters of Mexico’s Soda Tax Targeted With NSO Exploit Links](https://citizenlab.org/2017/02/bittersweet-nso-mexico-spyware/) - Citizen Lab
+- February 14, 2017: [Operation Kingphish: Uncovering a Campaign of Cyber Attacks against Civil Society in Qatar and Nepal](https://medium.com/amnesty-insights/operation-kingphish-uncovering-a-campaign-of-cyber-attacks-against-civil-society-in-qatar-and-aa40c9e08852) - Amnesty International
