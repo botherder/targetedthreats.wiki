@@ -53,6 +53,7 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - October 26, 2016: [Moonlight – Targeted attacks in the Middle East](http://blog.vectranetworks.com/blog/moonlight-middle-east-targeted-attacks) - Vectra Networks
 - November 11, 2016: [Fictitious Profiles and WebRTC's Privacy Leaks Used To Identify Iranian Activists](https://iranthreats.github.io/resources/webrtc-deanonymization/) - Anderson & Guarnieri
 - November 17, 2016: [It's Parliamentary: KeyBoy and the targeting of the Tibetan Community](https://citizenlab.org/2016/11/parliament-keyboy/) - Citizen Lab
+- November 21, 2016: [MoleRats: there's more to the naked eye](http://pwc.blogs.com/cyber_security_updates/2016/11/molerats-theres-more-to-the-naked-eye.html) - PwC
 - December 20, 2016: [Some Malware Victims in Turkey Have No Idea They’ve Been Targeted](https://motherboard.vice.com/read/some-malware-victims-in-turkey-have-no-idea-theyve-been-targeted) - Motherboard/Arsenal Consulting 
 - February 2, 2017: [Nile Phish: Large-Scale Phishing Campaign Targeting Egyptian Civil Society](https://citizenlab.org/2017/02/nilephish-report/) - Citizen Lab
 - February 6, 2017: [iKittens: Iranian Actor Resurfaces with Malware for Mac](https://iranthreats.github.io/resources/macdownloader-macos-malware/) - Anderson & Guarnieri
