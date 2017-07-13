@@ -61,3 +61,7 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - March 10, 2017: [False Friends: How Fake Accounts and Crude Malware Targeted Dissidents in Azerbaijan](https://medium.com/amnesty-insights/false-friends-how-fake-accounts-and-crude-malware-targeted-dissidents-in-azerbaijan-9b6594cafe60) - Amnesty International
 - May 25, 2017: [Tainted Leaks: Disinformation and Phishing With a Russian Nexus](https://citizenlab.org/2017/05/tainted-leaks-disinformation-phish/) - Citizen Lab
 - June 12, 2017: [Bahamut, Pursuing a Cyber Espionage Actor in the Middle East](https://www.bellingcat.com/news/mena/2017/06/12/bahamut-pursuing-cyber-espionage-actor-middle-east/) - Anderson & Guarnieri with Bellingcat
+- June 19, 2017: [Reckless Exploit: Mexican Journalists, Lawyers, and a Child Targeted with NSO Spyware](https://citizenlab.ca/2017/06/reckless-exploit-mexico-nso/) - Citizen Lab
+- June 29, 2017: [Reckless Redux: Senior Mexican Legislators and Politicians Targeted with NSO Spyware](https://citizenlab.ca/2017/06/more-mexican-nso-targets/) - Citizen Lab
+- July 5, 2017: [Insider Information: An intrusion campaign targeting Chinese language news sites](https://citizenlab.ca/2017/07/insider-information-an-intrusion-campaign-targeting-chinese-language-news-sites/) - Citizen Lab
+- July 10, 2017: [Reckless III: Investigation Into Mexican Mass Disappearance Targeted with NSO Spyware](https://citizenlab.ca/2017/07/mexico-disappearances-nso/) - Citizen Lab
