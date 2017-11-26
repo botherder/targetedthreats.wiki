@@ -66,4 +66,7 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - June 29, 2017: [Reckless Redux: Senior Mexican Legislators and Politicians Targeted with NSO Spyware](https://citizenlab.ca/2017/06/more-mexican-nso-targets/) - Citizen Lab
 - July 5, 2017: [Insider Information: An intrusion campaign targeting Chinese language news sites](https://citizenlab.ca/2017/07/insider-information-an-intrusion-campaign-targeting-chinese-language-news-sites/) - Citizen Lab
 - July 10, 2017: [Reckless III: Investigation Into Mexican Mass Disappearance Targeted with NSO Spyware](https://citizenlab.ca/2017/07/mexico-disappearances-nso/) - Citizen Lab
+- August 2, 2017: [Reckless IV: Lawyers for Murdered Mexican Women’s Families Targeted with NSO Spyware](https://citizenlab.ca/2017/08/lawyers-murdered-women-nso-group/) - Citizen Lab
+- August 10, 2017: [Reckless V: Director of Mexican Anti-Corruption Group Targeted with NSO Group’s Spyware](https://citizenlab.ca/2017/08/nso-spyware-mexico-corruption/) - Citizen Lab
+
 - November 6, 2017: [OceanLotus Blossoms: Mass Digital Surveillance and Attacks Targeting ASEAN, Asian Nations, the Media, Human Rights Groups, and Civil Society](https://www.volexity.com/blog/2017/11/06/oceanlotus-blossoms-mass-digital-surveillance-and-exploitation-of-asean-nations-the-media-human-rights-and-civil-society/) - Volexity
