@@ -31,7 +31,7 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - August 15, 2014: [Schrodinger’s Cat Video and the Death of Clear-Text](https://citizenlab.org/2014/08/cat-video-and-the-death-of-clear-text/) - CitizenLab
 - August 20, 2014: [When Governments Hack Opponents](https://www.usenix.org/system/files/conference/usenixsecurity14/sec14-paper-marczak.pdf) - Usenix
 - September 29, 2014: [Analysis of Code4HK](https://malware.lu/articles/2014/09/29/analysis-of-code4hk.html) - Malware.lu
-- October 9, 2014: [Democracy in Hong Kong Under Attack](http://www.volexity.com/blog/?p=33) - Volexity
+- October 9, 2014: [Democracy in Hong Kong Under Attack](https://www.volexity.com/blog/2014/10/09/democracy-in-hong-kong-under-attack/) - Volexity
 - March 9, 2015: [Hacking Team Reloaded? US-Based Ethiopian Journalists Again Targeted with Spyware](https://citizenlab.org/2015/03/hacking-team-reloaded-us-based-ethiopian-journalists-targeted-spyware/) - CitizenLab
 - March 10, 2015: [Tibetan Uprising Day Malware Attacks](https://citizenlab.org/2015/03/tibetan-uprising-day-malware-attacks/) - CitizenLab
 - June 15, 2015: [Targeted Attacks against Tibetan and Hong Kong Groups Exploiting CVE-2014-4114](https://citizenlab.org/2015/06/targeted-attacks-against-tibetan-and-hong-kong-groups-exploiting-cve-2014-4114/) - CitizenLab
