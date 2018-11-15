@@ -8,7 +8,7 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - April 20, 2012: [Some quick Syrian government malware analysis](http://syrianfreedom.org/some-quick-syrian-malware-analysis) - Syrian Freedom
 - May 3, 2012: [Targeted Attacks in Syria](https://www.f-secure.com/weblog/archives/00002356.html) - F-Secure
 - May 31, 2012: [Trojan Hidden in Fake Revolutionary Documents Targets Syrian Activists](https://www.eff.org/deeplinks/2012/05/trojan-hidden-fake-revolutionary-documents-targets-syrian-activists) - EFF
-- June 19, 2012" [Syrian Activists Targeted with BlackShades Spy Software](https://citizenlab.org/2012/06/syrian-activists-targeted-with-blackshades-spy-software/) - CitizenLab
+- June 19, 2012: [Syrian Activists Targeted with BlackShades Spy Software](https://citizenlab.org/2012/06/syrian-activists-targeted-with-blackshades-spy-software/) - CitizenLab
 - June 19, 2012: [New Trojan Spread Over Skype as Cat and Mouse Game Between Syrian Activists and Pro-Syrian-Government Hackers Continues](https://www.eff.org/deeplinks/2012/06/darkshades-rat-and-syrian-malware) - EFF
 - July 12, 2012: [New Malware Targeting Syrian Activists Uses Blackshades Commercial Trojan](https://www.eff.org/deeplinks/2012/07/new-blackshades-malware) - EFF
 - July 26, 2012: [Recent Observations in Tibet-Related Information Operations: Advanced social engineering for the distribution of LURK malware](https://citizenlab.org/2012/07/recent-observations/) - CitizenLab
@@ -70,3 +70,11 @@ This is a somewhat comprehensive list of reports published by a number of organi
 - August 2, 2017: [Reckless IV: Lawyers for Murdered Mexican Women’s Families Targeted with NSO Spyware](https://citizenlab.ca/2017/08/lawyers-murdered-women-nso-group/) - Citizen Lab
 - August 30, 2017: [Reckless V: Director of Mexican Anti-Corruption Group Targeted with NSO Group’s Spyware](https://citizenlab.ca/2017/08/nso-spyware-mexico-corruption/) - Citizen Lab
 - November 6, 2017: [OceanLotus Blossoms: Mass Digital Surveillance and Attacks Targeting ASEAN, Asian Nations, the Media, Human Rights Groups, and Civil Society](https://www.volexity.com/blog/2017/11/06/oceanlotus-blossoms-mass-digital-surveillance-and-exploitation-of-asean-nations-the-media-human-rights-and-civil-society/) - Volexity
+- December 6, 2017: [Champing at the Cyberbit](https://citizenlab.ca/2017/12/champing-cyberbit-ethiopian-dissidents-targeted-commercial-spyware/) - Citizen Lab
+- January 18, 2018: [EFF and Lookout Uncover New Malware Espionage Campaign Infecting Thousands Around the World](https://www.eff.org/press/releases/eff-and-lookout-uncover-new-malware-espionage-campaign-infecting-thousands-around) - EFF & Lookout
+- January 30, 2018: [Spying on a Budget](https://citizenlab.ca/2018/01/spying-on-a-budget-inside-a-phishing-operation-with-targets-in-the-tibetan-community/) - Citizen Lab
+- May 15, 2018: [Human Rights Under Surveillance - Digital Threats Against Human Rights Defenders in Pakistan](https://www.amnesty.org/en/documents/asa33/8366/2018/en/) - Amnesty International
+- August 8, 2018: [Familiar Feeling: A Malware Campaign Targeting the Tibetan Diaspora Resurfaces ](https://citizenlab.ca/2018/08/familiar-feeling-a-malware-campaign-targeting-the-tibetan-diaspora-resurfaces/) - Citizen Lab
+- September 18, 2018: [Hide and Seek: Tracking NSO Group’s Pegasus Spyware to Operations in 45 Countries](https://citizenlab.ca/2018/09/hide-and-seek-tracking-nso-groups-pegasus-spyware-to-operations-in-45-countries/) - Citizen Lab
+- August 1, 2018: [Amnesty International Among Targets of NSO-Powered Campaign](https://www.amnesty.org/en/latest/research/2018/08/amnesty-international-among-targets-of-nso-powered-campaign/) - Amnesty International
+- October 1, 2018: [The Kingdom Came to Canada How Saudi-Linked Digital Espionage Reached Canadian Soil](https://citizenlab.ca/2018/10/the-kingdom-came-to-canada-how-saudi-linked-digital-espionage-reached-canadian-soil/) - Citizen Lab
