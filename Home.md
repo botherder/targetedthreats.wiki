@@ -1,1 +1,1 @@
-You can view a list of reports related to the targeting of civil society at the [[Reports]] page.
+Closed.
